@@ -1,0 +1,3 @@
+a617831ab1fadbb036cd4d60962ea94c4773733c0e4d7dbb5ec552c753061618  tarteel-base-encoder.int8.onnx
+1b19292bee6eb2bd1514aa80793b580303b2868f8596ccf1bce79c46f3128c2b  tarteel-base-decoder.int8.onnx
+febeed8e568f92d9ca984580bc2e6b605b867dc5ba4486f9646de381b44a8226  tarteel-base-tokens.txt
